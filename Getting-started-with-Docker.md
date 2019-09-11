@@ -86,7 +86,7 @@ Run the `docker-compose.yml`
 docker-compose up
 ```
 
-## ⌛Restore DB
+## ♻Restore DB
 
 Find a postgresql docker container id and open the container
 
