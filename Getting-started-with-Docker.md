@@ -117,7 +117,7 @@ Now open the database using psql
 bash-4.4#: psql -U postgres -d [db-name]
 ```
 
-Show tables
+To see the tables, type the command below:
 
 ```
 [db-name]=# \dt *.*
